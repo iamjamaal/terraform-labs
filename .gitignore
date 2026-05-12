@@ -1,0 +1,13 @@
+# Terraform provider binaries — large downloaded tools
+.terraform/
+
+# State files — contain sensitive AWS resource info
+*.tfstate
+*.tfstate.backup
+
+# Crash logs
+crash.log
+
+# Override files
+override.tf
+override.tf.json
